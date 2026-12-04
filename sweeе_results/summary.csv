@@ -1,0 +1,4 @@
+run,cfg,params,imgsz,batch,batch_used,seed,epochs,status,minutes,score,0-200m_detection_rate,0-200m_precision,0-200m_false_alarms_per_min,0-200m_time_to_first_detection_s,0-200m_map50,200-400m_detection_rate,200-400m_precision,200-400m_false_alarms_per_min,200-400m_time_to_first_detection_s,200-400m_map50
+yolo11-tiny-p2_img960_b8_s42_50ep,yolo11-tiny-p2,352911,960,8,8,42,50,ok,6.9,0.2451,0.3562,0.3664,615.0000,0.2323,0.2847,0.2234,0.4114,398.5714,0.1561,0.2055
+yolo11-tiny-p2-w25_img960_b8_s42_50ep,yolo11-tiny-p2-w25,495987,960,8,8,42,50,ok,8.2,0.3536,0.3863,0.6040,252.8571,0.1225,0.4399,0.2277,0.5375,244.2857,0.1393,0.2673
+yolo11-tiny-p2_img960_b8_s42_100ep,yolo11-tiny-p2,352911,960,8,8,42,100,ok,8.8,0.3699,0.3916,0.6495,211.0714,0.2974,0.4699,0.2414,0.4391,384.6429,0.1649,0.2700
