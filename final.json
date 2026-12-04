@@ -1,0 +1,39 @@
+{
+  "run": "yolo11-tiny-p2-w25_img960_b8_s42_50ep",
+  "cfg": "yolo11-tiny-p2-w25",
+  "params": 495987,
+  "imgsz": 960,
+  "batch": 8,
+  "seed": 42,
+  "epochs": 50,
+  "conf": 0.2,
+  "weights": "weights/best.pt",
+  "valid": {
+    "0-200m": {
+      "gt_boxes": 932,
+      "tp": 416,
+      "fp": 394,
+      "fn": 516,
+      "detection_rate": 0.44635193133047213,
+      "precision": 0.5135802469135803,
+      "false_alarms_per_min": 422.14285714285717,
+      "time_to_first_detection_s": 0.12916666666666649,
+      "tracks": 197,
+      "tracks_never_detected": 117,
+      "map50": 0.43989345435615135
+    },
+    "200-400m": {
+      "gt_boxes": 1164,
+      "tp": 312,
+      "fp": 411,
+      "fn": 852,
+      "detection_rate": 0.26804123711340205,
+      "precision": 0.4315352697095436,
+      "false_alarms_per_min": 440.35714285714283,
+      "time_to_first_detection_s": 0.13478260869565203,
+      "tracks": 503,
+      "tracks_never_detected": 273,
+      "map50": 0.2672935799624443
+    }
+  }
+}

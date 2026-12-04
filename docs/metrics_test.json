@@ -1,0 +1,94 @@
+{
+  "overall": {
+    "0-200m": {
+      "gt_boxes": 2859,
+      "tp": 643,
+      "fp": 1810,
+      "fn": 2216,
+      "detection_rate": 0.22490381252186079,
+      "precision": 0.26212800652262536,
+      "false_alarms_per_min": 590.2173913043479,
+      "time_to_first_detection_s": 1.4777777777777779,
+      "tracks": 235,
+      "tracks_never_detected": 145,
+      "map50": 0.13483959517183094
+    },
+    "200-400m": {
+      "gt_boxes": 665,
+      "tp": 24,
+      "fp": 412,
+      "fn": 641,
+      "detection_rate": 0.03609022556390978,
+      "precision": 0.05504587155963303,
+      "false_alarms_per_min": 134.34782608695653,
+      "time_to_first_detection_s": 2.2988505747126435,
+      "tracks": 418,
+      "tracks_never_detected": 389,
+      "map50": 0.012575271271806503
+    },
+    "n_frames": 184,
+    "conf": 0.2
+  },
+  "per_clip": {
+    "13722965": {
+      "0-200m": {
+        "gt_boxes": 265,
+        "tp": 58,
+        "fp": 856,
+        "fn": 207,
+        "detection_rate": 0.2188679245283019,
+        "precision": 0.06345733041575492,
+        "false_alarms_per_min": 558.2608695652174,
+        "time_to_first_detection_s": 0.22222222222222218,
+        "tracks": 41,
+        "tracks_never_detected": 20,
+        "map50": 0.029213904316285774
+      },
+      "200-400m": {
+        "gt_boxes": 0,
+        "tp": 0,
+        "fp": 241,
+        "fn": 0,
+        "detection_rate": NaN,
+        "precision": 0.0,
+        "false_alarms_per_min": 157.17391304347825,
+        "time_to_first_detection_s": NaN,
+        "tracks": 0,
+        "tracks_never_detected": 0,
+        "map50": NaN
+      },
+      "n_frames": 92,
+      "conf": 0.2
+    },
+    "15008747": {
+      "0-200m": {
+        "gt_boxes": 2594,
+        "tp": 585,
+        "fp": 954,
+        "fn": 2009,
+        "detection_rate": 0.22552043176561296,
+        "precision": 0.38011695906432746,
+        "false_alarms_per_min": 622.1739130434783,
+        "time_to_first_detection_s": 1.8599033816425126,
+        "tracks": 194,
+        "tracks_never_detected": 125,
+        "map50": 0.216929586103977
+      },
+      "200-400m": {
+        "gt_boxes": 665,
+        "tp": 24,
+        "fp": 171,
+        "fn": 641,
+        "detection_rate": 0.03609022556390978,
+        "precision": 0.12307692307692308,
+        "false_alarms_per_min": 111.52173913043478,
+        "time_to_first_detection_s": 2.2988505747126435,
+        "tracks": 418,
+        "tracks_never_detected": 389,
+        "map50": 0.03253357252898099
+      },
+      "n_frames": 92,
+      "conf": 0.2
+    }
+  }
+}
