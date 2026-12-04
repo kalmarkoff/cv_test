@@ -16,9 +16,9 @@ OUT = ROOT / "sweep_results"
 
 CFGS = [ROOT / "configs/yolo11-tiny-p2.yaml", ROOT / "configs/yolo11-tiny-p2-w25.yaml"]
 IMGSZS = [960, 1280]
-BATCHES = [8, 16]
+BATCHES = [8]
 SEEDS = [42, 7]
-EPOCHS = [10, 20, 30]
+EPOCHS = [50]
 
 SUMMARY_FIELDS = ["run", "cfg", "params", "imgsz", "batch", "batch_used", "seed", "epochs", "status", "minutes",
                   "score"] + [f"{b}_{k}" for b in BANDS for k in
@@ -102,7 +102,7 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     log(f"device {DEVICE}, cuda {torch.cuda.is_available()}, "
         f"gpu {torch.cuda.get_device_name(0) if torch.cuda.is_available() else '-'}")
-    for cfg, imgsz, batch, seed in product(CFGS, IMGSZS, BATCHES, SEEDS):
+    for seed, imgsz, cfg, batch in product(SEEDS, IMGSZS, CFGS, BATCHES):
         best = None
         for epochs in EPOCHS:
             res = run(cfg, imgsz, batch, seed, epochs)
