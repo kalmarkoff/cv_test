@@ -1,0 +1,5 @@
+path: /Users/yaroslav/PycharmProjects/cv-test/data
+train: [images/train]
+val: images/valid
+names:
+  0: vehicle

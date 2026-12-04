@@ -3,10 +3,20 @@ from pathlib import Path
 
 from ultralytics import YOLO
 
+from metrics import evaluate, print_table
+
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 MODEL_CFG = ROOT / "configs/yolo11-tiny-p2.yaml"
 MAX_PARAMS = 500_000
+
+SEED = 42
+BATCH_SIZE = 16
+IMGSZ = 1280
+PATIENCE = 10
+DEVICE = "mps"
+PROJECT = str(ROOT / "runs")
+NAME = "yolo11_tiny_p2"
 
 
 def write_data_yaml(final: bool) -> Path:
@@ -27,45 +37,49 @@ def count_params(model: YOLO) -> int:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--cfg", default=str(MODEL_CFG))
-    ap.add_argument("--imgsz", type=int, default=1280)
-    ap.add_argument("--epochs", type=int, default=200)
-    ap.add_argument("--batch", type=int, default=8)
-    ap.add_argument("--device", default="mps")
-    ap.add_argument("--name", default="tiny_p2")
+    ap.add_argument("--epochs", type=int, default=10)
     ap.add_argument("--final", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
-    model = YOLO(args.cfg)
+    model = YOLO(MODEL_CFG)
     n = count_params(model)
     print(f"detector parameters: {n:,}")
     assert n < MAX_PARAMS, f"{n:,} params >= {MAX_PARAMS:,} limit"
     if args.dry_run:
         return
 
-    data_yaml = write_data_yaml(args.final)
+    run_name = f"{NAME}_{args.epochs}ep" + ("_final" if args.final else "")
     model.train(
-        data=str(data_yaml),
-        imgsz=args.imgsz,
+        data=str(write_data_yaml(args.final)),
+        imgsz=IMGSZ,
         epochs=args.epochs,
-        batch=args.batch,
-        device=args.device,
-        project=str(ROOT / "runs"),
-        name=args.name + ("_final" if args.final else ""),
+        batch=BATCH_SIZE,
+        device=DEVICE,
+        project=PROJECT,
+        name=run_name,
+        exist_ok=True,
         pretrained=False,
         single_cls=True,
-        patience=0 if args.final else 50,
+        patience=0 if args.final else PATIENCE,
+        seed=SEED,
+        deterministic=True,
         mosaic=1.0,
         scale=0.5,
         degrees=10.0,
         fliplr=0.5,
         flipud=0.5,
-        hsv_h=0.015, hsv_s=0.7, hsv_v=0.4,
-        close_mosaic=20,
-        seed=0,
+        hsv_h=0.0,
+        hsv_s=0.0,
+        hsv_v=0.0,
+        close_mosaic=0,
         plots=True,
     )
+
+    if not args.final:
+        run_dir = Path(PROJECT) / run_name
+        res = evaluate(run_dir / "weights" / "best.pt", "valid", device=DEVICE, out_dir=run_dir)
+        print_table(res)
 
 
 if __name__ == "__main__":
