@@ -31,14 +31,14 @@ def video_fps():
     return fps
 
 
-def distance_m(box, img_w):
-    focal_px = (img_w / 2) / math.tan(math.radians(HFOV_DEG / 2))
+def distance_m(box, img_long_side):
+    focal_px = (img_long_side / 2) / math.tan(math.radians(HFOV_DEG / 2))
     length_px = max(box[2] - box[0], box[3] - box[1], 1e-6)
     return CAR_LENGTH_M * focal_px / length_px
 
 
-def band_of(box, img_w):
-    d = distance_m(box, img_w)
+def band_of(box, img_long_side):
+    d = distance_m(box, img_long_side)
     for name, (lo, hi) in BANDS.items():
         if lo <= d < hi:
             return name
@@ -81,7 +81,7 @@ def predict(weights, frames, device, imgsz=IMGSZ):
 def match(frames):
     for f in frames:
         order = np.argsort(f["conf"])[::-1]
-        gt_band = [band_of(g, f["w"]) for g in f["gt"]]
+        gt_band = [band_of(g, max(f["w"], f["h"])) for g in f["gt"]]
         used = set()
         f["pred_status"] = [None] * len(f["pred"])
         f["gt_hit_conf"] = [None] * len(f["gt"])
@@ -99,7 +99,7 @@ def match(frames):
                 f["gt_hit_conf"][best_j] = f["conf"][i]
                 f["pred_status"][i] = ("tp", gt_band[best_j])
             else:
-                f["pred_status"][i] = ("fp", band_of(p, f["w"]))
+                f["pred_status"][i] = ("fp", band_of(p, max(f["w"], f["h"])))
         f["gt_band"] = gt_band
 
 

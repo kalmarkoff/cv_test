@@ -3,7 +3,7 @@ from pathlib import Path
 import cv2
 
 TRAIN_VIDEOS = ["8968356", "5382494", "8457857", "3405804"]
-TEST_VIDEOS = ["13722965"]
+TEST_VIDEOS = ["13722965", "15008747"]
 
 VIDEOS_DIR = Path("vids")
 OUT_DIR = Path("data/images")

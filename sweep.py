@@ -61,8 +61,18 @@ def run(cfg, imgsz, batch, seed, epochs):
     t0 = time.time()
     try:
         log(f"start {name}")
-        run_dir, params, batch_used = train_one(cfg=cfg, epochs=epochs, seed=seed, batch=batch, imgsz=imgsz,
-                                    project=OUT / "runs", name=name, device=DEVICE)
+        kwargs = dict(cfg=cfg, epochs=epochs, seed=seed, batch=batch, imgsz=imgsz,
+                      project=OUT / "runs", name=name, device=DEVICE)
+        try:
+            run_dir, params, batch_used = train_one(**kwargs)
+        except torch.cuda.OutOfMemoryError:
+            raise
+        except Exception as e:
+            log(f"retry {name} with workers=0 after: {type(e).__name__}: {str(e)[:200]}")
+            gc.collect()
+            if torch.cuda.is_available():
+                torch.cuda.empty_cache()
+            run_dir, params, batch_used = train_one(workers=0, **kwargs)
         res = evaluate(run_dir / "weights" / "best.pt", "valid", device=DEVICE, out_dir=run_dir,
                        log_path=OUT / "metrics_log.csv", imgsz=imgsz)
         row.update(status="ok", params=params, batch_used=batch_used, score=f"{score(res):.4f}")

@@ -16,6 +16,7 @@ BATCH_SIZE = 16
 IMGSZ = 1280
 EPOCHS = 10
 PATIENCE = 10
+WORKERS = 2
 PROJECT = ROOT / "runs"
 NAME = "yolo11_tiny_p2"
 
@@ -48,7 +49,7 @@ def count_params(model: YOLO) -> int:
 
 
 def train_one(cfg=MODEL_CFG, epochs=EPOCHS, seed=SEED, batch=BATCH_SIZE, imgsz=IMGSZ,
-              project=PROJECT, name=NAME, device=DEVICE, final=False):
+              project=PROJECT, name=NAME, device=DEVICE, final=False, workers=WORKERS):
     model = YOLO(str(cfg))
     n = count_params(model)
     assert n < MAX_PARAMS, f"{n:,} params >= {MAX_PARAMS:,} limit"
@@ -58,6 +59,7 @@ def train_one(cfg=MODEL_CFG, epochs=EPOCHS, seed=SEED, batch=BATCH_SIZE, imgsz=I
         epochs=epochs,
         batch=batch,
         device=device,
+        workers=workers,
         project=str(project),
         name=name,
         exist_ok=True,
