@@ -59,18 +59,19 @@ YOLO11 cut down from 2.6 M to 352,911 parameters (`configs/yolo11-tiny-p2.yaml`)
 **Sweep** (`sweep.py`):
 
 - runs were made on one RTX 2070 Super; the score of a run is mean mAP@0.5 over the two bands on **valid**;
-- runs done: width 0.1875 at 10/20/30 epochs (seeds 42 and 7, batch 8 and 16), width 0.25 at 20 epochs, then both widths at 50 epochs and width 0.1875 with up to 100 epochs (imgsz 960, batch 8, seed 42). Every run log is in `sweep_results/`;
-- scores rose with every step in epochs (0.19 at 30 → 0.25 at 50 → 0.37 for the 100-epoch run, which early-stopped at epoch 67 with the best epoch 57); time did not allow imgsz 1280 or more seeds;
+- runs done: width 0.1875 at 10/20/30 epochs (seeds 42 and 7, batch 8 and 16), width 0.25 at 20 epochs, then both widths at 50 epochs and up to 100 epochs (batch 8, seed 42; imgsz 960, and 1100 for the last run). Every run log is in `sweep_results/`;
+- scores rose with longer training and with a larger input: width 0.1875 went 0.15 (30 ep) → 0.25 (50) → 0.37 (100, early stop at 67); width 0.25 went 0.15 (20) → 0.35 (50) → 0.44 (100 at imgsz 1100, early stop at 61); time did not allow imgsz 1280 or more seeds;
 - the shipped checkpoint (best epoch by Ultralytics' valid fitness), the run and the confidence threshold are all chosen on **valid**; the eval clips are not used for any of them;
 - the model is not retrained on train + gap + valid (`train.py --final` exists but was not run), so the shipped weights are the sweep checkpoint.
 
-| Run (imgsz 960, batch 8, seed 42) | Params | Epochs | Valid score |
+| Run (batch 8, seed 42) | Params | Imgsz / epochs | Valid score |
 |---|---|---|---|
-| yolo11-tiny-p2 | 352,911 | 30 | 0.149 |
-| yolo11-tiny-p2 | 352,911 | 50 | 0.245 |
-| yolo11-tiny-p2-w25 | 495,987 | 20 | 0.152 |
-| yolo11-tiny-p2-w25 | 495,987 | 50 | 0.354 |
-| **yolo11-tiny-p2** | **352,911** | **100 (stopped at 67)** | **0.370** |
+| yolo11-tiny-p2 | 352,911 | 960 / 30 | 0.149 |
+| yolo11-tiny-p2 | 352,911 | 960 / 50 | 0.245 |
+| yolo11-tiny-p2-w25 | 495,987 | 960 / 20 | 0.152 |
+| yolo11-tiny-p2-w25 | 495,987 | 960 / 50 | 0.354 |
+| yolo11-tiny-p2 | 352,911 | 960 / 100 (stopped at 67) | 0.370 |
+| **yolo11-tiny-p2-w25** | **495,987** | **1100 / 100 (stopped at 61)** | **0.441** |
 
 
 ## Eval setup
@@ -116,35 +117,35 @@ All metrics are computed by `metrics.py`, separately for each band.
 
 ## Results
 
-**Selected model:** `yolo11-tiny-p2`, **352,911 parameters**, imgsz 960, best epoch 57 of 67 (early stop), confidence threshold **0.20**. The threshold maximises the mean F1 of the two bands on valid (`select_model.py`, grid 0.05–0.70). Selection log: `final.json`.
+**Selected model:** `yolo11-tiny-p2-w25`, **495,987 parameters**, imgsz 1100, best epoch 51 of 61 (early stop), confidence threshold **0.20**. The threshold maximises the mean F1 of the two bands on valid (`select_model.py`, grid 0.05–0.70). Selection log: `final.json`.
 
 **Valid** (used for selection):
 
 | Metric | 0–200 m | 200–400 m |
 |---|---|---|
-| Detection rate | 0.45 | 0.31 |
-| Precision | 0.56 | 0.38 |
-| False alarms / min | 357 | 616 |
-| Time to first detection, s | 0.31 | 0.12 |
-| mAP@0.5 | 0.47 | 0.27 |
+| Detection rate | 0.50 | 0.32 |
+| Precision | 0.60 | 0.49 |
+| False alarms / min | 326 | 410 |
+| Time to first detection, s | 0.13 | 0.09 |
+| mAP@0.5 | 0.52 | 0.37 |
 
 **Test**, eval clip 15008747, scored once (`final_eval.py`):
 
 | Metric | 0–200 m | 200–400 m |
 |---|---|---|
-| Detection rate | 0.25 | 0.06 |
-| Precision | 0.51 | 0.18 |
-| False alarms / min | 406 | 128 |
-| Time to first detection, s | 2.20 | 0.59 |
-| mAP@0.5 | 0.32 | 0.06 |
+| Detection rate | 0.34 | 0.12 |
+| Precision | 0.51 | 0.16 |
+| False alarms / min | 547 | 277 |
+| Time to first detection, s | 1.40 | 0.43 |
+| mAP@0.5 | 0.36 | 0.06 |
 | GT boxes | 2,594 | 665 |
 
 **Reading the numbers.**
 
 - The model is weak on the eval clip and much weaker than on valid. A residential area with parked cars under trees is a scene the training set does not have; the training clips are mostly highways.
-- 200–400 m is almost not detected on test. The far vehicles in 15008747 are 25–50 px in a 4K frame, which becomes 6–12 px at imgsz 960.
+- 200–400 m is almost not detected on test. The far vehicles in 15008747 are 25–50 px in a 4K frame, which becomes 7–14 px at imgsz 1100.
 - False alarms per minute are high because the formula counts every FP box per sampled frame, and the frames hold dozens of vehicles each.
-- Time to first detection only covers tracks that get detected. Many are never detected: 117 of 194 tracks at 0–200 m and 384 of 418 at 200–400 m.
+- Time to first detection only covers tracks that get detected. Many are never detected: 111 of 194 tracks at 0–200 m and 367 of 418 at 200–400 m.
 
 Eval frames with predictions and ground truth: `docs/eval_frames/` (green = ground truth, orange = prediction 0–200 m, magenta = prediction 200–400 m). Video: `docs/eval_15008747.mp4`. Weights: `weights/best.pt`.
 

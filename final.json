@@ -1,8 +1,8 @@
 {
-  "run": "yolo11-tiny-p2_img960_b8_s42_100ep",
-  "cfg": "yolo11-tiny-p2",
-  "params": 352911,
-  "imgsz": 960,
+  "run": "yolo11-tiny-p2-w25_img1100_b8_s42_100ep",
+  "cfg": "yolo11-tiny-p2-w25",
+  "params": 495987,
+  "imgsz": 1100,
   "batch": 8,
   "seed": 42,
   "epochs": 100,
@@ -11,29 +11,29 @@
   "valid": {
     "0-200m": {
       "gt_boxes": 932,
-      "tp": 417,
-      "fp": 333,
-      "fn": 515,
-      "detection_rate": 0.44742489270386265,
-      "precision": 0.556,
-      "false_alarms_per_min": 356.7857142857143,
-      "time_to_first_detection_s": 0.3059360730593605,
+      "tp": 462,
+      "fp": 304,
+      "fn": 470,
+      "detection_rate": 0.4957081545064378,
+      "precision": 0.6031331592689295,
+      "false_alarms_per_min": 325.7142857142857,
+      "time_to_first_detection_s": 0.13333333333333316,
       "tracks": 197,
-      "tracks_never_detected": 124,
-      "map50": 0.4698947638179523
+      "tracks_never_detected": 112,
+      "map50": 0.5162547926667486
     },
     "200-400m": {
       "gt_boxes": 1164,
-      "tp": 355,
-      "fp": 575,
-      "fn": 809,
-      "detection_rate": 0.30498281786941583,
-      "precision": 0.3817204301075269,
-      "false_alarms_per_min": 616.0714285714286,
-      "time_to_first_detection_s": 0.12106918238993701,
+      "tp": 372,
+      "fp": 383,
+      "fn": 792,
+      "detection_rate": 0.31958762886597936,
+      "precision": 0.49271523178807947,
+      "false_alarms_per_min": 410.35714285714283,
+      "time_to_first_detection_s": 0.08979591836734685,
       "tracks": 503,
-      "tracks_never_detected": 291,
-      "map50": 0.26997557554680107
+      "tracks_never_detected": 258,
+      "map50": 0.36632488676360003
     }
   }
 }

@@ -1,7 +1,0 @@
-run,split,conf,band,detection_rate,precision,false_alarms_per_min,time_to_first_detection_s,map50,tp,fp,fn
-yolo11-tiny-p2_img960_b8_s42_50ep,valid,0.25,0-200m,0.356,0.366,615.00,0.23,0.285,332,574,600
-yolo11-tiny-p2_img960_b8_s42_50ep,valid,0.25,200-400m,0.223,0.411,398.57,0.16,0.206,260,372,904
-yolo11-tiny-p2-w25_img960_b8_s42_50ep,valid,0.25,0-200m,0.386,0.604,252.86,0.12,0.440,360,236,572
-yolo11-tiny-p2-w25_img960_b8_s42_50ep,valid,0.25,200-400m,0.228,0.538,244.29,0.14,0.267,265,228,899
-yolo11-tiny-p2_img960_b8_s42_100ep,valid,0.25,0-200m,0.392,0.649,211.07,0.30,0.470,365,197,567
-yolo11-tiny-p2_img960_b8_s42_100ep,valid,0.25,200-400m,0.241,0.439,384.64,0.16,0.270,281,359,883
