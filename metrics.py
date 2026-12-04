@@ -70,10 +70,10 @@ def load_gt(split):
     return frames
 
 
-def predict(weights, frames, device):
+def predict(weights, frames, device, imgsz=IMGSZ):
     model = YOLO(weights)
     for f in frames:
-        r = model.predict(str(f["img"]), imgsz=IMGSZ, conf=0.001, max_det=1000, device=device, verbose=False)[0]
+        r = model.predict(str(f["img"]), imgsz=imgsz, conf=0.001, max_det=1000, device=device, verbose=False)[0]
         f["pred"] = r.boxes.xyxy.cpu().numpy().tolist()
         f["conf"] = r.boxes.conf.cpu().numpy().tolist()
 
@@ -205,9 +205,9 @@ def compute(frames, conf):
     return out
 
 
-def evaluate(weights, split, conf=CONF, device="mps", out_dir=None):
+def evaluate(weights, split, conf=CONF, device=None, out_dir=None, log_path=None, imgsz=IMGSZ):
     frames = load_gt(split)
-    predict(weights, frames, device)
+    predict(weights, frames, device, imgsz)
     match(frames)
     res = compute(frames, conf)
     res["weights"] = str(weights)
@@ -215,7 +215,8 @@ def evaluate(weights, split, conf=CONF, device="mps", out_dir=None):
     if out_dir is not None:
         out_dir = Path(out_dir)
         (out_dir / f"metrics_{split}.json").write_text(json.dumps(res, indent=2))
-        log = ROOT / "runs" / "metrics_log.csv"
+        log = Path(log_path) if log_path else ROOT / "runs" / "metrics_log.csv"
+        log.parent.mkdir(parents=True, exist_ok=True)
         new = not log.exists()
         with log.open("a", newline="") as fh:
             w = csv.writer(fh)
@@ -246,10 +247,11 @@ def main():
     ap.add_argument("weights")
     ap.add_argument("--split", default="valid")
     ap.add_argument("--conf", type=float, default=CONF)
-    ap.add_argument("--device", default="mps")
+    ap.add_argument("--device", default=None)
+    ap.add_argument("--imgsz", type=int, default=IMGSZ)
     args = ap.parse_args()
     res = evaluate(args.weights, args.split, args.conf, args.device,
-                   out_dir=Path(args.weights).resolve().parent.parent)
+                   out_dir=Path(args.weights).resolve().parent.parent, imgsz=args.imgsz)
     print_table(res)
 
 
