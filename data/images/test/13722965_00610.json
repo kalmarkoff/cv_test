@@ -1,0 +1,92 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "label": "vehicle",
+      "shape_type": "rectangle",
+      "flags": {},
+      "points": [
+        [
+          388.76976,
+          238.8096
+        ],
+        [
+          524.59488,
+          238.8096
+        ],
+        [
+          524.59488,
+          511.8336
+        ],
+        [
+          388.76976,
+          511.8336
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "attributes": {}
+    },
+    {
+      "label": "vehicle",
+      "shape_type": "rectangle",
+      "flags": {},
+      "points": [
+        [
+          934.13412,
+          1972.92096
+        ],
+        [
+          1107.60156,
+          1972.92096
+        ],
+        [
+          1107.60156,
+          2337.4943999999996
+        ],
+        [
+          934.13412,
+          2337.4943999999996
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "attributes": {}
+    },
+    {
+      "label": "vehicle",
+      "shape_type": "rectangle",
+      "flags": {},
+      "points": [
+        [
+          966.4757999999999,
+          3360.0499200000004
+        ],
+        [
+          1161.42228,
+          3360.0499200000004
+        ],
+        [
+          1161.42228,
+          3838.42176
+        ],
+        [
+          966.4757999999999,
+          3838.42176
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "attributes": {}
+    }
+  ],
+  "imagePath": "13722965_00610.jpg",
+  "imageData": null,
+  "imageHeight": 3840,
+  "imageWidth": 2160
+}

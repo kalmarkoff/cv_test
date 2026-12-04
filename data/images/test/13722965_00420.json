@@ -1,0 +1,38 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "label": "vehicle",
+      "shape_type": "rectangle",
+      "flags": {},
+      "points": [
+        [
+          943.36596,
+          2227.73568
+        ],
+        [
+          1131.9058800000003,
+          2227.73568
+        ],
+        [
+          1131.9058800000003,
+          2626.57728
+        ],
+        [
+          943.36596,
+          2626.57728
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "attributes": {}
+    }
+  ],
+  "imagePath": "13722965_00420.jpg",
+  "imageData": null,
+  "imageHeight": 3840,
+  "imageWidth": 2160
+}

@@ -1,0 +1,6 @@
+*.pdf
+.venv/
+.idea/
+__pycache__/
+.DS_Store
+runs/

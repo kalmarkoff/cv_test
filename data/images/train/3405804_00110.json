@@ -1,0 +1,1467 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          1920.5771470120467,
+          1286.6444552508246
+        ],
+        [
+          2080.8228027077803,
+          1286.6444552508246
+        ],
+        [
+          2080.8228027077803,
+          1381.5846
+        ],
+        [
+          1920.5771470120467,
+          1381.5846
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          1534.11456,
+          1156.8711600000001
+        ],
+        [
+          1717.77408,
+          1156.8711600000001
+        ],
+        [
+          1717.77408,
+          1269.7938
+        ],
+        [
+          1534.11456,
+          1269.7938
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          1238.1427199999998,
+          553.79052
+        ],
+        [
+          1451.5084800000002,
+          553.79052
+        ],
+        [
+          1451.5084800000002,
+          648.41796
+        ],
+        [
+          1238.1427199999998,
+          648.41796
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3471.85344,
+          796.66524
+        ],
+        [
+          3700.9439999999995,
+          796.66524
+        ],
+        [
+          3700.9439999999995,
+          925.23492
+        ],
+        [
+          3471.85344,
+          925.23492
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          1998.43968,
+          1443.28284
+        ],
+        [
+          2212.0435199999997,
+          1443.28284
+        ],
+        [
+          2212.0435199999997,
+          1566.3531600000001
+        ],
+        [
+          1998.43968,
+          1566.3531600000001
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          163.85088,
+          735.86124
+        ],
+        [
+          230.84736,
+          735.86124
+        ],
+        [
+          230.84736,
+          774.2379599999999
+        ],
+        [
+          163.85088,
+          774.2379599999999
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3506.5152,
+          533.25108
+        ],
+        [
+          3730.44864,
+          533.25108
+        ],
+        [
+          3730.44864,
+          671.26428
+        ],
+        [
+          3506.5152,
+          671.26428
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3711.09312,
+          715.31208
+        ],
+        [
+          3839.61408,
+          715.31208
+        ],
+        [
+          3839.61408,
+          875.4285600000001
+        ],
+        [
+          3711.09312,
+          875.4285600000001
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          2184.48,
+          778.27284
+        ],
+        [
+          2244.6911999999998,
+          778.27284
+        ],
+        [
+          2244.6911999999998,
+          815.9022000000001
+        ],
+        [
+          2184.48,
+          815.9022000000001
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          555.69984,
+          929.1866399999999
+        ],
+        [
+          653.3856,
+          929.1866399999999
+        ],
+        [
+          653.3856,
+          992.7770399999999
+        ],
+        [
+          555.69984,
+          992.7770399999999
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3087.41952,
+          495.33984
+        ],
+        [
+          3160.59072,
+          495.33984
+        ],
+        [
+          3160.59072,
+          538.27632
+        ],
+        [
+          3087.41952,
+          538.27632
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          1843.94688,
+          578.52252
+        ],
+        [
+          2039.28384,
+          578.52252
+        ],
+        [
+          2039.28384,
+          698.83668
+        ],
+        [
+          1843.94688,
+          698.83668
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3382.87104,
+          440.66484
+        ],
+        [
+          3595.2614399999998,
+          440.66484
+        ],
+        [
+          3595.2614399999998,
+          580.25916
+        ],
+        [
+          3382.87104,
+          580.25916
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3121.5264,
+          661.6015199999999
+        ],
+        [
+          3193.1078399999997,
+          661.6015199999999
+        ],
+        [
+          3193.1078399999997,
+          735.8148
+        ],
+        [
+          3121.5264,
+          735.8148
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          1140.6048,
+          1972.77768
+        ],
+        [
+          1215.4732800000002,
+          1972.77768
+        ],
+        [
+          1215.4732800000002,
+          2019.2176800000002
+        ],
+        [
+          1140.6048,
+          2019.2176800000002
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          2169.08928,
+          722.6582400000001
+        ],
+        [
+          2273.65248,
+          722.6582400000001
+        ],
+        [
+          2273.65248,
+          779.88096
+        ],
+        [
+          2169.08928,
+          779.88096
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          2851.676971435547,
+          514.9464111328125
+        ],
+        [
+          2934.4686279296875,
+          514.9464111328125
+        ],
+        [
+          2934.4686279296875,
+          565.0548706054688
+        ],
+        [
+          2851.676971435547,
+          565.0548706054688
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3388.3609008789062,
+          957.2198944091797
+        ],
+        [
+          3479.2650756835938,
+          957.2198944091797
+        ],
+        [
+          3479.2650756835938,
+          1006.0783996582031
+        ],
+        [
+          3388.3609008789062,
+          1006.0783996582031
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3726.814453125,
+          896.9082794189453
+        ],
+        [
+          3839.9193115234375,
+          896.9082794189453
+        ],
+        [
+          3839.9193115234375,
+          983.0583648681641
+        ],
+        [
+          3726.814453125,
+          983.0583648681641
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3660.29296875,
+          1001.47216796875
+        ],
+        [
+          3839.6258544921875,
+          1001.47216796875
+        ],
+        [
+          3839.6258544921875,
+          1090.474609375
+        ],
+        [
+          3660.29296875,
+          1090.474609375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3014.8638610839844,
+          622.4700927734375
+        ],
+        [
+          3090.5919799804688,
+          622.4700927734375
+        ],
+        [
+          3090.5919799804688,
+          683.6136474609375
+        ],
+        [
+          3014.8638610839844,
+          683.6136474609375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3690.3001708984375,
+          342.98974609375
+        ],
+        [
+          3839.6085205078125,
+          342.98974609375
+        ],
+        [
+          3839.6085205078125,
+          459.6279296875
+        ],
+        [
+          3690.3001708984375,
+          459.6279296875
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3091.1433715820312,
+          556.5131225585938
+        ],
+        [
+          3187.0048828125,
+          556.5131225585938
+        ],
+        [
+          3187.0048828125,
+          606.33251953125
+        ],
+        [
+          3091.1433715820312,
+          606.33251953125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          2909.2323608398438,
+          530.2239990234375
+        ],
+        [
+          3007.0891723632812,
+          530.2239990234375
+        ],
+        [
+          3007.0891723632812,
+          588.1488037109375
+        ],
+        [
+          2909.2323608398438,
+          588.1488037109375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3267.852783203125,
+          1188.3447265625
+        ],
+        [
+          3386.8828125,
+          1188.3447265625
+        ],
+        [
+          3386.8828125,
+          1248.2513427734375
+        ],
+        [
+          3267.852783203125,
+          1248.2513427734375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3184.3939819335938,
+          749.7142333984375
+        ],
+        [
+          3271.8711547851562,
+          749.7142333984375
+        ],
+        [
+          3271.8711547851562,
+          786.6638793945312
+        ],
+        [
+          3184.3939819335938,
+          786.6638793945312
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3560.52685546875,
+          1079.7385559082031
+        ],
+        [
+          3656.6695556640625,
+          1079.7385559082031
+        ],
+        [
+          3656.6695556640625,
+          1125.5421447753906
+        ],
+        [
+          3560.52685546875,
+          1125.5421447753906
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          2922.5631408691406,
+          644.2175903320312
+        ],
+        [
+          3003.4036254882812,
+          644.2175903320312
+        ],
+        [
+          3003.4036254882812,
+          703.92529296875
+        ],
+        [
+          2922.5631408691406,
+          703.92529296875
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3507.2539672851562,
+          946.1568450927734
+        ],
+        [
+          3729.5489501953125,
+          946.1568450927734
+        ],
+        [
+          3729.5489501953125,
+          1070.6665802001953
+        ],
+        [
+          3507.2539672851562,
+          1070.6665802001953
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3357.2992553710938,
+          909.1819686889648
+        ],
+        [
+          3452.4099731445312,
+          909.1819686889648
+        ],
+        [
+          3452.4099731445312,
+          968.3604507446289
+        ],
+        [
+          3357.2992553710938,
+          968.3604507446289
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3026.6063842773438,
+          548.6083374023438
+        ],
+        [
+          3117.7044067382812,
+          548.6083374023438
+        ],
+        [
+          3117.7044067382812,
+          594.5645751953125
+        ],
+        [
+          3026.6063842773438,
+          594.5645751953125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3274.3751831054688,
+          710.862548828125
+        ],
+        [
+          3366.227294921875,
+          710.862548828125
+        ],
+        [
+          3366.227294921875,
+          759.333984375
+        ],
+        [
+          3274.3751831054688,
+          759.333984375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          2947.7920532226562,
+          600.2112426757812
+        ],
+        [
+          3031.614288330078,
+          600.2112426757812
+        ],
+        [
+          3031.614288330078,
+          644.8010864257812
+        ],
+        [
+          2947.7920532226562,
+          644.8010864257812
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3335.927978515625,
+          736.121337890625
+        ],
+        [
+          3457.4750366210938,
+          736.121337890625
+        ],
+        [
+          3457.4750366210938,
+          787.3157348632812
+        ],
+        [
+          3335.927978515625,
+          787.3157348632812
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3794.260009765625,
+          476.7383117675781
+        ],
+        [
+          3839.8173828125,
+          476.7383117675781
+        ],
+        [
+          3839.8173828125,
+          564.7583618164062
+        ],
+        [
+          3794.260009765625,
+          564.7583618164062
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3524.3665161132812,
+          674.4982299804688
+        ],
+        [
+          3598.0943603515625,
+          674.4982299804688
+        ],
+        [
+          3598.0943603515625,
+          721.4654541015625
+        ],
+        [
+          3524.3665161132812,
+          721.4654541015625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          1134.4869995117188,
+          1020.99462890625
+        ],
+        [
+          1214.2451171875,
+          1020.99462890625
+        ],
+        [
+          1214.2451171875,
+          1059.26611328125
+        ],
+        [
+          1134.4869995117188,
+          1059.26611328125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3321.822021484375,
+          869.169189453125
+        ],
+        [
+          3406.3814697265625,
+          869.169189453125
+        ],
+        [
+          3406.3814697265625,
+          938.013427734375
+        ],
+        [
+          3321.822021484375,
+          938.013427734375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3209.2086181640625,
+          1806.2103271484375
+        ],
+        [
+          3414.6627197265625,
+          1806.2103271484375
+        ],
+        [
+          3414.6627197265625,
+          1952.1685791015625
+        ],
+        [
+          3209.2086181640625,
+          1952.1685791015625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3278.7178955078125,
+          848.407470703125
+        ],
+        [
+          3361.7557373046875,
+          848.407470703125
+        ],
+        [
+          3361.7557373046875,
+          891.038818359375
+        ],
+        [
+          3278.7178955078125,
+          891.038818359375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3393.605224609375,
+          801.154296875
+        ],
+        [
+          3458.101806640625,
+          801.154296875
+        ],
+        [
+          3458.101806640625,
+          841.750244140625
+        ],
+        [
+          3393.605224609375,
+          841.750244140625
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3300.7518310546875,
+          796.931884765625
+        ],
+        [
+          3371.770751953125,
+          796.931884765625
+        ],
+        [
+          3371.770751953125,
+          847.3193359375
+        ],
+        [
+          3300.7518310546875,
+          847.3193359375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3137.06255402237,
+          1079.6956843083524
+        ],
+        [
+          3219.259773659593,
+          1079.6956843083524
+        ],
+        [
+          3219.259773659593,
+          1117.7553803109681
+        ],
+        [
+          3137.06255402237,
+          1117.7553803109681
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3157.324550455417,
+          1122.2173387946063
+        ],
+        [
+          3217.551348760499,
+          1122.2173387946063
+        ],
+        [
+          3217.551348760499,
+          1167.9630185983383
+        ],
+        [
+          3157.324550455417,
+          1167.9630185983383
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3221.7394964815285,
+          1124.0221759340557
+        ],
+        [
+          3279.0006542732845,
+          1124.0221759340557
+        ],
+        [
+          3279.0006542732845,
+          1162.833887411442
+        ],
+        [
+          3221.7394964815285,
+          1162.833887411442
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3213.0662513391753,
+          1162.498372815006
+        ],
+        [
+          3301.1716130653645,
+          1162.498372815006
+        ],
+        [
+          3301.1716130653645,
+          1195.6024796633649
+        ],
+        [
+          3213.0662513391753,
+          1195.6024796633649
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3551.2446206277077,
+          726.2452020256337
+        ],
+        [
+          3654.1876909623415,
+          726.2452020256337
+        ],
+        [
+          3654.1876909623415,
+          788.6836365430515
+        ],
+        [
+          3551.2446206277077,
+          788.6836365430515
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3462.6055651558163,
+          775.3777380336664
+        ],
+        [
+          3536.185940291841,
+          775.3777380336664
+        ],
+        [
+          3536.185940291841,
+          820.5485281705683
+        ],
+        [
+          3462.6055651558163,
+          820.5485281705683
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "vehicle",
+      "score": null,
+      "points": [
+        [
+          3229.260787681282,
+          799.8366717291163
+        ],
+        [
+          3308.4320157104885,
+          799.8366717291163
+        ],
+        [
+          3308.4320157104885,
+          843.1485283401037
+        ],
+        [
+          3229.260787681282,
+          843.1485283401037
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "vehicle",
+      "shape_type": "rectangle",
+      "flags": {},
+      "points": [
+        [
+          3212,
+          1099
+        ],
+        [
+          3326,
+          1099
+        ],
+        [
+          3326,
+          1175
+        ],
+        [
+          3212,
+          1175
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "attributes": {}
+    }
+  ],
+  "imagePath": "3405804_00110.jpg",
+  "imageData": null,
+  "imageHeight": 2160,
+  "imageWidth": 3840,
+  "description": ""
+}

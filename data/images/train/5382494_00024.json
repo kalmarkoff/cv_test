@@ -1,0 +1,227 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "label": "vehicle",
+      "shape_type": "rectangle",
+      "flags": {},
+      "points": [
+        [
+          1826.63808,
+          1524.3800400000002
+        ],
+        [
+          1864.53888,
+          1524.3800400000002
+        ],
+        [
+          1864.53888,
+          1562.3118
+        ],
+        [
+          1826.63808,
+          1562.3118
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "attributes": {}
+    },
+    {
+      "label": "vehicle",
+      "shape_type": "rectangle",
+      "flags": {},
+      "points": [
+        [
+          84.38208,
+          1333.0007999999998
+        ],
+        [
+          164.73408,
+          1333.0007999999998
+        ],
+        [
+          164.73408,
+          1357.98768
+        ],
+        [
+          84.38208,
+          1357.98768
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "attributes": {}
+    },
+    {
+      "label": "vehicle",
+      "shape_type": "rectangle",
+      "flags": {},
+      "points": [
+        [
+          1835.52384,
+          1357.03512
+        ],
+        [
+          1862.3424,
+          1357.03512
+        ],
+        [
+          1862.3424,
+          1385.84088
+        ],
+        [
+          1835.52384,
+          1385.84088
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "attributes": {}
+    },
+    {
+      "label": "vehicle",
+      "shape_type": "rectangle",
+      "flags": {},
+      "points": [
+        [
+          565.85664,
+          1318.22964
+        ],
+        [
+          625.87968,
+          1318.22964
+        ],
+        [
+          625.87968,
+          1342.7175599999998
+        ],
+        [
+          565.85664,
+          1342.7175599999998
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "attributes": {}
+    },
+    {
+      "label": "vehicle",
+      "shape_type": "rectangle",
+      "flags": {},
+      "points": [
+        [
+          1808.5242538452148,
+          979.9889526367188
+        ],
+        [
+          1822.6043243408203,
+          979.9889526367188
+        ],
+        [
+          1822.6043243408203,
+          991.1048126220703
+        ],
+        [
+          1808.5242538452148,
+          991.1048126220703
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "attributes": {}
+    },
+    {
+      "label": "vehicle",
+      "shape_type": "rectangle",
+      "flags": {},
+      "points": [
+        [
+          1811.0844421386719,
+          946.643798828125
+        ],
+        [
+          1829.1900787353516,
+          946.643798828125
+        ],
+        [
+          1829.1900787353516,
+          958.772705078125
+        ],
+        [
+          1811.0844421386719,
+          958.772705078125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "attributes": {}
+    },
+    {
+      "label": "vehicle",
+      "shape_type": "rectangle",
+      "flags": {},
+      "points": [
+        [
+          1848.7283325195312,
+          946.74951171875
+        ],
+        [
+          1861.1662902832031,
+          946.74951171875
+        ],
+        [
+          1861.1662902832031,
+          956.425048828125
+        ],
+        [
+          1848.7283325195312,
+          956.425048828125
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "attributes": {}
+    },
+    {
+      "label": "vehicle",
+      "shape_type": "rectangle",
+      "flags": {},
+      "points": [
+        [
+          1290.0683898925781,
+          1258.6501159667969
+        ],
+        [
+          1318.8966674804688,
+          1258.6501159667969
+        ],
+        [
+          1318.8966674804688,
+          1281.509521484375
+        ],
+        [
+          1290.0683898925781,
+          1281.509521484375
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "attributes": {}
+    }
+  ],
+  "imagePath": "5382494_00024.jpg",
+  "imageData": null,
+  "imageHeight": 2160,
+  "imageWidth": 3840
+}

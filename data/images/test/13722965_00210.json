@@ -1,0 +1,119 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "label": "vehicle",
+      "shape_type": "rectangle",
+      "flags": {},
+      "points": [
+        [
+          1232.41716,
+          1419.46944
+        ],
+        [
+          1404.4849199999999,
+          1419.46944
+        ],
+        [
+          1404.4849199999999,
+          1758.78336
+        ],
+        [
+          1232.41716,
+          1758.78336
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "attributes": {}
+    },
+    {
+      "label": "vehicle",
+      "shape_type": "rectangle",
+      "flags": {},
+      "points": [
+        [
+          879.8457599999999,
+          2121.12192
+        ],
+        [
+          1065.60144,
+          2121.12192
+        ],
+        [
+          1065.60144,
+          2502.8294399999995
+        ],
+        [
+          879.8457599999999,
+          2502.8294399999995
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "attributes": {}
+    },
+    {
+      "label": "vehicle",
+      "shape_type": "rectangle",
+      "flags": {},
+      "points": [
+        [
+          294.67152,
+          1644.41664
+        ],
+        [
+          499.14144000000005,
+          1644.41664
+        ],
+        [
+          499.14144000000005,
+          2115.66528
+        ],
+        [
+          294.67152,
+          2115.66528
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "attributes": {}
+    },
+    {
+      "label": "vehicle",
+      "shape_type": "rectangle",
+      "flags": {},
+      "points": [
+        [
+          1187.24076,
+          1061.0016
+        ],
+        [
+          1352.1718799999999,
+          1061.0016
+        ],
+        [
+          1352.1718799999999,
+          1371.6
+        ],
+        [
+          1187.24076,
+          1371.6
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "attributes": {}
+    }
+  ],
+  "imagePath": "13722965_00210.jpg",
+  "imageData": null,
+  "imageHeight": 3840,
+  "imageWidth": 2160
+}

@@ -1,0 +1,119 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "label": "vehicle",
+      "shape_type": "rectangle",
+      "flags": {},
+      "points": [
+        [
+          1121.42988,
+          0.43392000000000763
+        ],
+        [
+          1257.5466000000001,
+          0.43392000000000763
+        ],
+        [
+          1257.5466000000001,
+          161.69856000000001
+        ],
+        [
+          1121.42988,
+          161.69856000000001
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "attributes": {}
+    },
+    {
+      "label": "vehicle",
+      "shape_type": "rectangle",
+      "flags": {},
+      "points": [
+        [
+          352.13724,
+          1791.3657600000001
+        ],
+        [
+          531.25092,
+          1791.3657600000001
+        ],
+        [
+          531.25092,
+          2148.42048
+        ],
+        [
+          352.13724,
+          2148.42048
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "attributes": {}
+    },
+    {
+      "label": "vehicle",
+      "shape_type": "rectangle",
+      "flags": {},
+      "points": [
+        [
+          881.7541200000001,
+          2050.98624
+        ],
+        [
+          1062.09468,
+          2050.98624
+        ],
+        [
+          1062.09468,
+          2431.4918399999997
+        ],
+        [
+          881.7541200000001,
+          2431.4918399999997
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "attributes": {}
+    },
+    {
+      "label": "vehicle",
+      "shape_type": "rectangle",
+      "flags": {},
+      "points": [
+        [
+          1310,
+          2083
+        ],
+        [
+          1627,
+          2083
+        ],
+        [
+          1627,
+          2723
+        ],
+        [
+          1310,
+          2723
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "attributes": {}
+    }
+  ],
+  "imagePath": "13722965_00110.jpg",
+  "imageData": null,
+  "imageHeight": 3840,
+  "imageWidth": 2160
+}
